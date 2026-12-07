@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jacob Barninger – Cybersecurity Analytics and Operations student at Penn State">
+    <title>Jacob Barninger | Cybersecurity Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- html2pdf.js library for the Download PDF button -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" defer></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#top" class="nav-logo">JB</a>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode">🌙</button>
+            <button id="download-pdf" class="btn-small">Download PDF</button>
+        </div>
+    </nav>
+
+    <main id="resume">
+        <!-- Header Section -->
+        <header id="top">
+            <h1>Jacob Barninger</h1>
+            <h2>Cybersecurity Analytics &amp; Operations Student</h2>
+            <p>Randolph, NJ &nbsp;|&nbsp; The Pennsylvania State University</p>
+        </header>
+
+        <!-- About Me Section -->
+        <section class="about-section" id="about">
+            <h2 class="section-title">Hey, I'm Jacob</h2>
+            <div class="about-content">
+                <div class="profile-pic" aria-label="Profile picture">JB</div>
+                <!-- To use a real photo: replace the div above with
+                     <img src="images/profile.jpg" alt="Jacob Barninger" class="profile-pic"> -->
+                <div class="about-text">
+                    <p>I'm a Cybersecurity Analytics and Operations student at Penn State (Class of 2028) with hands-on experience in network security, digital forensics, and offensive security through competitive Capture the Flag events.</p>
+                    <p>I've placed 14th out of 100+ teams at UND CyberHawks Nationals, built a multithreaded TCP proxy in Python for my home lab, and developed full-stack projects in Java, SQL, and JavaScript.</p>
+                    <p>Outside of security, I play and help coach club lacrosse, run, ski, and keep up with the latest cyber news.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section class="section alt" id="education">
+            <h2 class="section-title">Education</h2>
+            <div class="card edu-card">
+                <div class="card-head">
+                    <h3>The Pennsylvania State University</h3>
+                    <span class="date">Expected May 2028</span>
+                </div>
+                <p class="subtitle">B.S. in Cybersecurity Analytics and Operations &nbsp;·&nbsp; GPA 3.51 / 4.00</p>
+                <p><strong>Relevant Coursework:</strong> Network Security, Digital Forensics, Cyber Threat Analysis</p>
+            </div>
+        </section>
+
+        <!-- Experience Section (click an entry for a toast) -->
+        <section class="section" id="experience">
+            <h2 class="section-title">Experience</h2>
+            <p class="hint">Click an entry to learn more</p>
+            <div class="timeline">
+                <div class="timeline-item" data-company="Capture the Flag Competitions">
+                    <div class="card-head">
+                        <h3>Capture the Flag (CTF) Competitions</h3>
+                        <span class="date">Jun 2025 – Present</span>
+                    </div>
+                    <p class="subtitle">UIUCTF · Meta CTF · US Cyber Games · UND CyberHawks Nationals — Remote</p>
+                    <ul>
+                        <li>Placed 14th of 100+ teams at UND CyberHawks Nationals (Sep 2025) with a three-person team, solving cryptography, web and binary exploitation, reverse engineering, and forensics challenges.</li>
+                        <li>Competed monthly in Meta CTF events and solved 20+ challenges at the US Cyber Games using Python, Wireshark, Burp Suite, and Ghidra.</li>
+                    </ul>
+                </div>
+                <div class="timeline-item" data-company="the Competitive Cyber Security Organization">
+                    <div class="card-head">
+                        <h3>Competitive Cyber Security Organization (CCSO)</h3>
+                        <span class="date">Sep 2024 – Present</span>
+                    </div>
+                    <p class="subtitle">Analyst — University Park, PA</p>
+                    <ul>
+                        <li>Practiced offensive and defensive security techniques through weekly hands-on activities and competitions with 100+ members.</li>
+                        <li>Participated in CTF competitions, placing nationally.</li>
+                    </ul>
+                </div>
+                <div class="timeline-item" data-company="Tamarack Day Camp">
+                    <div class="card-head">
+                        <h3>Tamarack Day Camp</h3>
+                        <span class="date">Jun 2025 – Aug 2026</span>
+                    </div>
+                    <p class="subtitle">Camp Counselor / Lifeguard — Randolph, NJ</p>
+                    <ul>
+                        <li>Supervised 15+ campers daily, enforcing safety procedures and keeping groups organized and engaged.</li>
+                    </ul>
+                </div>
+                <div class="timeline-item" data-company="Randolph Township">
+                    <div class="card-head">
+                        <h3>Randolph Township</h3>
+                        <span class="date">Jun 2023 – Aug 2026</span>
+                    </div>
+                    <p class="subtitle">Lifeguard — Randolph, NJ</p>
+                    <ul>
+                        <li>Monitored swimming areas, enforced safety rules, and responded to emergencies using first aid and CPR.</li>
+                    </ul>
+                </div>
+                <div class="timeline-item" data-company="Penn State Men's Club Lacrosse">
+                    <div class="card-head">
+                        <h3>Penn State Men's Club Lacrosse</h3>
+                        <span class="date">Sep 2024 – Present</span>
+                    </div>
+                    <p class="subtitle">Member / Coach — University Park, PA</p>
+                    <ul>
+                        <li>Trained weekly with 50+ teammates and helped coach the team throughout the season.</li>
+                        <li>Contributed to THON fundraising, helping the team rank top 10 among general organizations for donations.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="section alt" id="projects">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-icon">🛡️</div>
+                    <h3>Network Security Home Lab</h3>
+                    <span class="date">Sep 2026 – Oct 2026</span>
+                    <p>A multithreaded TCP proxy written in Python with socket programming that forwards client requests and server responses, handling many simultaneous connections on separate threads. Tested against a local HTTP server, then extended with byte-transfer logging and socket timeouts for better traffic visibility.</p>
+                    <div class="tags"><span>Python</span><span>Sockets</span><span>Threading</span><span>Networking</span></div>
+                </article>
+                <article class="project-card">
+                    <div class="project-icon">📅</div>
+                    <h3>Java Course Scheduler</h3>
+                    <span class="date">Apr 2025 – May 2025</span>
+                    <p>A full GUI scheduling system built with Java Swing and backed by a SQL database through JDBC. Supports dynamic queries, waitlists, and database-driven UI components that keep course information current.</p>
+                    <div class="tags"><span>Java</span><span>Swing</span><span>SQL</span><span>JDBC</span></div>
+                    <a class="project-link" href="https://github.com/JBlax88/courseScheduler" target="_blank" rel="noopener">View on GitHub →</a>
+                </article>
+                <article class="project-card">
+                    <div class="project-icon">👟</div>
+                    <h3>Mock Shoe Storefront</h3>
+                    <span class="date">Sep 2026 – Nov 2026</span>
+                    <p>A responsive storefront built with HTML, CSS, JavaScript, and Bootstrap 5, featuring a validated React checkout form. Products load from JSON via jQuery and Fetch, and the cart persists in localStorage.</p>
+                    <div class="tags"><span>JavaScript</span><span>React</span><span>Bootstrap 5</span><span>jQuery</span></div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Skills Section with animated progress bars -->
+        <section class="section" id="skills">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-group">
+                    <h3>Programming</h3>
+                    <div class="skill"><div class="skill-label"><span>Python</span><span>85%</span></div><div class="bar"><div class="fill" data-level="85"></div></div></div>
+                    <div class="skill"><div class="skill-label"><span>Java</span><span>75%</span></div><div class="bar"><div class="fill" data-level="75"></div></div></div>
+                    <div class="skill"><div class="skill-label"><span>SQL</span><span>70%</span></div><div class="bar"><div class="fill" data-level="70"></div></div></div>
+                    <div class="skill"><div class="skill-label"><span>HTML / CSS / JavaScript</span><span>70%</span></div><div class="bar"><div class="fill" data-level="70"></div></div></div>
+                </div>
+                <div class="skill-group">
+                    <h3>Security Tools</h3>
+                    <div class="skill"><div class="skill-label"><span>Wireshark</span><span>80%</span></div><div class="bar"><div class="fill" data-level="80"></div></div></div>
+                    <div class="skill"><div class="skill-label"><span>Burp Suite</span><span>70%</span></div><div class="bar"><div class="fill" data-level="70"></div></div></div>
+                    <div class="skill"><div class="skill-label"><span>Ghidra</span><span>65%</span></div><div class="bar"><div class="fill" data-level="65"></div></div></div>
+                    <div class="skill"><div class="skill-label"><span>Metasploit</span><span>60%</span></div><div class="bar"><div class="fill" data-level="60"></div></div></div>
+                </div>
+            </div>
+            <div class="chips">
+                <span>Linux</span><span>Excel</span><span>PowerPoint</span><span>Teams</span><span>Slack</span>
+                <span>English (Native)</span><span>French (Seal of Biliteracy)</span>
+            </div>
+        </section>
+
+        <!-- Connect with Me Section (from starter) -->
+        <section class="links-section" id="connect">
+            <h2>Connect with Me</h2>
+            <div class="links-container">
+                <a class="link-item" href="https://www.linkedin.com/in/jacobbarninger" target="_blank" rel="noopener">
+                    <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" class="circle-image">
+                    <p>LinkedIn</p>
+                </a>
+                <a class="link-item" href="https://github.com/JBlax88" target="_blank" rel="noopener">
+                    <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub" class="circle-image">
+                    <p>GitHub</p>
+                </a>
+                <a class="link-item" href="mailto:jbarninger88@gmail.com">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3095/3095181.png" alt="Email" class="circle-image">
+                    <p>Email</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- Contact Form with validation -->
+        <section class="section alt" id="contact" data-html2pdf-ignore>
+            <h2 class="section-title">Contact</h2>
+            <form id="contact-form" novalidate>
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="At least 10 characters"></textarea>
+                <button type="submit" class="btn">Send Message</button>
+                <p id="form-error" class="form-error" role="alert"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Jacob Barninger · Built with HTML, CSS &amp; JavaScript · Hosted on GitHub Pages</p>
+        <p class="ai-note">Portions of this site's code and text were generated with the help of a generative AI tool and edited by me. See README for citation.</p>
+    </footer>
+
+    <!-- Toast notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
